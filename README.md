@@ -1,11 +1,9 @@
-# shell-interp
+# shell-interpreter
 
-Minimal shell interpreter (pipes, redirects, variables)
+Unix shell interpreter with pipes and redirects. Single-file Python CLI, zero dependencies.
 
 ## Usage
 
 ```bash
-python3 shell_interp.py --help
+python3 shell_interp.py
 ```
-
-Zero dependencies. Python 3.8+.
